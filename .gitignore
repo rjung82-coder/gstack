@@ -36,3 +36,9 @@ supabase/.temp/
 
 # Throughput analysis — local-only, regenerate via scripts/garry-output-comparison.ts
 docs/throughput-*.json
+
+# Ai Hemaya — CCTV video binaries are tracked separately (see videos/MANIFEST.md)
+videos/*.mp4
+videos/*.mov
+videos/*.webm
+videos/*.mkv
